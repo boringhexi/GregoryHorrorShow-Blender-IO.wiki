@@ -30,3 +30,12 @@ There is sort of a way around this (merge vertices and use Blender's automatic n
 ## Some animations look weird, is this a bug?
 
 See [this list of known animation oddities](https://github.com/boringhexi/blender3d_GregoryHorrorShow/issues/1). If it isn't one of those, it might be a bug, so please let me know.
+
+## vertex colors
+TODO
+
+## ghs_unmatched
+TODO
+
+## using Blender as an animation viewer
+TODO
