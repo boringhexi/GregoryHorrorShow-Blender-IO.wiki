@@ -1,0 +1,361 @@
+## EU FILE.STM
+
+|EU file|contents                                                                                                 |
+|-------|---------------------------------------------------------------------------------------------------------|
+|000    |fonts, probably                                                                                          |
+|001    |part of map UI?                                                                                          |
+|002    |unused USA region title screens |
+|003    |7 unknown files                                                                                          |
+|004    |Gregory Shop UI? Also has some HUD stuff                                                                 |
+|005    |[Models of items found on the ground](#005stm-objects-found-on-the-ground)   |
+|006    |item and book icons                                                                                      |
+|007    |item and book names                                                                                      |
+|008    |icons seen around doors, e.g. heart, Z, music note                                                       |
+|009    |item storage/bookshelf UI?                                                                               |
+|00a    |Start menu UI (e.g. player condition)                                                                    |
+|00b    |NPC memo/timetable UI                                                                                    |
+|00c    |map UI (includes NPC icons)                                                                              |
+|00d    |Death stamp UI                                                                                           |
+|00e    |Load UI                                                                                                  |
+|00f    |Options menu UI                                                                                          |
+|010    |Name entry UI                                                                                            |
+|011    |Book reading UI?                                                                                         |
+|012    |Language/video mode UI                                                                                   |
+|013    |Save UI                                                                                                  |
+|014    |HUD player condition (scared/etc)                                                                        |
+|015    |Horror Show blood drip screen transition effect                                                          |
+|016    |GAME OVER model (with animated “blood drip” effect)                                                      |
+|017    |Death dream scene                                                                                        |
+|018    |PS2 save icons? (as seen in PS2 BIOS memcard browser)                                                    |
+|019    |Hell’s Roulette effects, and models for WINNER DRAW etc                                                  |
+|01a    |Hell’s Roulette card effects (incl. Shatter card, w-up/down)                                             |
+|01b    |Hell’s Roulette effect names, control prompt                                                             |
+|01c    |Hell’s Roulette HUD                                                                                      |
+|01d    |Hell’s Roulette prize UI                                                                                 |
+|01e    |Figurine viewer UI                                                                                       |
+|01f    |German language text files                                                                               |
+|020    |Dummied language out text files                                                                          |
+|021    |[English language text files](#021stm-english-language-text-files) |
+|022    |French language text files                                                                               |
+|023    |Dummied language out text files                                                                          |
+|024    |orange flame                                                                                             |
+|025    |red flame                                                                                                |
+|026    |effects when you are discovered (question mark, exclamation point) |
+|027    |various effects, incl. soul bottle                                                                       |
+|028    |door stuff                                                                                               |
+|029    |[held objects](#029stm-held-objects)                                                 |
+|02a    |unknown file type…                                                                                       |
+|02b    |controller not connected message                                                                         |
+|02c    |boy player textures                                                                                      |
+|02d    |boy player models/animations                                                                             |
+|02e    |girl player textures                                                                                     |
+|02f    |girl player models/animations                                                                            |
+|030    |GAME OVER  model duplicate (with animated “blood drip” effect)                                           |
+|031    |GAME OVER model in French                                                                                |
+|032    |GAME OVER model in German                                                                                |
+|033    |Lobby Culling?                                                                                           |
+|034    |Upper Floor Balcony                                                                                      |
+|035    |Lobby Props                                                                                              |
+|036    |Lower Floor Corridor                                                                                     |
+|037    |Lower Floor Corridor Props                                                                               |
+|038    |Bedroom                                                                                                  |
+|039    |Bedroom Props                                                                                            |
+|03a    |Guest Room                                                                                               |
+|03b    |Guest Room Props                                                                                         |
+|03c    |Figurines                                                                                                |
+|03d    |Neko Room                                                                                                |
+|03e    |Neko Room Props                                                                                          |
+|03f    |Catherine's Room                                                                                         |
+|040    |Catherine's Room Props                                                                                   |
+|041    |Lost Doll's Room                                                                                         |
+|042    |Lost Doll's Room Props                                                                                   |
+|043    |Judgment Factory                                                                                         |
+|044    |Judgment Factory Props                                                                                   |
+|045    |Mummy Fam Room                                                                                           |
+|046    |Mummy Fam Room Props                                                                                     |
+|047    |Jacuzzi                                                                                                  |
+|048    |Jacuzzi Props                                                                                            |
+|049    |Changing Room                                                                                            |
+|04a    |Changing Room Props                                                                                      |
+|04b    |Conference Room                                                                                          |
+|04c    |Conference Room Props                                                                                    |
+|04d    |Save Room                                                                                                |
+|04e    |Save Room Props                                                                                          |
+|04f    |Library                                                                                                  |
+|050    |Library Props                                                                                            |
+|051    |Storeroom                                                                                                |
+|052    |Storeroom Props                                                                                          |
+|053    |Reception Bedroom                                                                                        |
+|054    |Reception Bedroom Props                                                                                  |
+|055    |Infirmary                                                                                                |
+|056    |Infirmary Props                                                                                          |
+|057    |Dining Room                                                                                              |
+|058    |Dining Room Props                                                                                        |
+|059    |Kitchen                                                                                                  |
+|05a    |Kitchen Props                                                                                            |
+|05b    |Room Dupe?                                                                                               |
+|05c    |Gregory Shop Props                                                                                       |
+|05d    |Gregory Shop B                                                                                           |
+|05e    |Courtyard A                                                                                              |
+|05f    |Courtyard B                                                                                              |
+|060    |Catacomb Entrance                                                                                        |
+|061    |Nothing                                                                                                  |
+|062    |Marble Corridor                                                                                          |
+|063    |Nothing                                                                                                  |
+|064    |Luxury Suite                                                                                             |
+|065    |Luxury Suite Props                                                                                       |
+|066    |Decrepit Corridor                                                                                        |
+|067    |Decrepit Corridor Props                                                                                  |
+|068    |Courtyard Upstairs                                                                                       |
+|069    |Courtyard Upstairs Props                                                                                 |
+|06a    |Bar                                                                                                      |
+|06b    |Bar Props                                                                                                |
+|06c    |Cactus Gunman's Room                                                                                     |
+|06d    |Cactus Gunman's Room Props                                                                               |
+|06e    |2F West Vacancy                                                                                          |
+|06f    |2F West Vacancy Props                                                                                    |
+|070    |Cactus Girl's Room                                                                                       |
+|071    |Cactus Girl's Room Props                                                                                 |
+|072    |Roulette Boy’s room                                                                                      |
+|073    |Roulette Boy's Room Props                                                                                |
+|074    |2F East Vacancy                                                                                          |
+|075    |2F East Vacancy Props                                                                                    |
+|076    |Common Room Bits                                                                                         |
+|077    |Chef's Room?                                                                                             |
+|078    |Clock Fam's Room                                                                                         |
+|079    |Clock Fam's Room Props                                                                                   |
+|07a    |Gold Room                                                                                                |
+|07b    |Gold Room Props                                                                                          |
+|07c    |Mama's Room                                                                                              |
+|07d    |Mama's Room Props                                                                                        |
+|07e    |Tower Summit                                                                                             |
+|07f    |Tower Summit Door                                                                                        |
+|080    |Basement Entrance                                                                                        |
+|081    |Basement Entrance Props                                                                                  |
+|082    |BF1 West                                                                                                 |
+|083    |BF1 West Props                                                                                           |
+|084    |BF1 East                                                                                                 |
+|085    |BF1 East Props                                                                                           |
+|086    |UNUSED ROOM?!                                                                                            |
+|087    |UNUSED ROOM?! Props                                                                                      |
+|088    |Tower Base                                                                                               |
+|089    |Tower Base Props                                                                                         |
+|08a    |Final Catacomb                                                                                           |
+|08b    |Final Catacomb Props                                                                                     |
+|08c    |Storage Room 2                                                                                           |
+|08d    |Storage Room 2 Props                                                                                     |
+|08e    |Angel Dog's Room                                                                                         |
+|08f    |Angel Dog's Room Props                                                                                   |
+|090    |Storage Room 1                                                                                           |
+|091    |Storage Room 1 Props                                                                                     |
+|092    |Storage Room Dupe?                                                                                       |
+|093    |Storage Room Dupe? Props                                                                                 |
+|094    |Storage Room 3                                                                                           |
+|095    |Storage Room 3 Props                                                                                     |
+|096    |Roulette Room                                                                                            |
+|097    |Roulette Room Props                                                                                      |
+|098    |Torture Chamber                                                                                          |
+|099    |Torture Chamber Props                                                                                    |
+|09a    |Roulette Entrance 1                                                                                      |
+|09b    |Roulette Entrance 1 Props                                                                                |
+|09c    |BF2                                                                                                      |
+|09d    |BF2 Props                                                                                                |
+|09e    |Roulette Entrance 2                                                                                      |
+|09f    |Roulette Entrance 2 Props                                                                                |
+|0a0    |BF3                                                                                                      |
+|0a1    |BF3 Props                                                                                                |
+|0a2    |Roulette Entrance 3                                                                                      |
+|0a3    |Roulette Entrance 3 Props                                                                                |
+|0a4    |HORROR SHOW ROOM                                                                                         |
+|0a5    |Horror Show room lighting?                                                                               |
+|0a6    |Wrecked Lobby                                                                                            |
+|0a7    |Wrecked Lobby Props                                                                                      |
+|0a8    |Final Chase                                                                                              |
+|0a9    |Final Chase Props                                                                                        |
+|0aa    |[many characters'](#0aastm-many-characters) textures/models/animations                                   |
+|0ab    |lots of ATR files (NPC collision?)                                                                       |
+|0ac    |Gregory textures (for Hell’s Roulette)                                                                   |
+|0ad    |Gregory models/animations (for Hell’s Roulette)                                                          |
+|0ae    |Roulette Boy textures (for Hell’s Roulette)                                                              |
+|0af    |Roulette Boy models/animations (for Hell’s Roulette)                                                     |
+|0b0    |Gregory Mama textures                                                                                    |
+|0b1    |Gregory Mama models/animations                                                                           |
+|0b2    |Death textures                                                                                           |
+|0b3    |Death models/animations                                                                                  |
+|0b4    |Gregory ghost textures                                                                                   |
+|0b5    |Gregory ghost models/animations                                                                          |
+|0b6    |Mama Attacks                                                                                             |
+|0b7    |Mama Attacks Hard                                                                                        |
+|0b8    |Mama Attacks Hard Dupe                                                                                   |
+|0b9    |Circle thing                                                                                             |
+|0ba    |Mama Attacks B                                                                                           |
+|0bb    |Mama Attacks C                                                                                           |
+|0bc    |Mama Attacks D                                                                                           |
+|0bd    |Angel Moves                                                                                              |
+|0be    |Final Escape effects?                                                                                    |
+|0bf    |Final Escape effects?                                                                                    |
+|0c0    |Roulette Boy Horror Effects                                                                              |
+|0c1-0e8   |just 16 bytes of 0xff                                                                                 |
+|0e9    |part of map UI? Like 001                                                                              |
+|0ea    |EU title screen, this one is actually used                  |
+|0eb    |Gregory Shop UI? Also has some HUD stuff. Like 004                                                    |
+|0ec    |item and book icons, like 006                                                                         |
+|0ed    |item and book names, like 007                                                                         |
+|0ee    |item storage/bookshelf UI? Like 009                                                                   |
+|0ef    |Start menu UI? (e.g. player conditions) like 00a                                                      |
+|0f0    |NPC memo/timetable UI, like 00b                                                                       |
+|0f1    |map UI (includes character icons) like 00c                                                            |
+|0f2    |Death stamp UI,  like 00d                                                                             |
+|0f3    |Load UI,  like 00e                                                                                    |
+|0f4    |Options menu UI,  like 00f                                                                            |
+|0f5    |Name entry UI,  like 010                                                                              |
+|0f6    |Book reading UI? like 011                                                                             |
+|0f7    |Save UI, like 013                                                                                     |
+|0f8    |Death dream scene, like 017                                                                           |
+|0f9    |Hell’s Roulette effect names, control prompt, like 01b                                                |
+|0fa    |Hell’s Roulette HUD, like 01c                                                                         |
+|0fb    |Hell’s Roulette prize UI, like 01d                                                                    |
+|0fc    |Figurine viewer UI, like 01e                                                                          |
+|0fd-110    |stuff above in French…                                                                            |
+|111-124    |stuff above in German…                                                                            |
+|125    |No controller connected message (English)                                                                |
+|126    |No controller connected message (French)                                                                 |
+|127    |No controller connected message (German)                                                                 |
+|128-12a    |PAUSE                                                                                                |
+
+## 005.stm: Objects found on the ground
+| model file | texture | object |
+|---|---|---|
+|00|0a|juice bottle|
+|01|0b|present    |
+|02|0c|green herb |
+|03|0d|medkit     |
+|04|0e|crate      |
+|05|0f|book       |
+|06|10|dirty book |
+|07|11|doll       |
+|08|12|banana peel|
+|09|13|mushroom   |
+
+## 021.stm: English language text files
+And maybe for the other languages, too.
+|file|contents|
+|---|---|
+|000| various misc messages, James' diary, choice selection (e.g. Yes/No)|
+|001| Gregory incidental stuff                                           |
+|002| Judgement Boy incidental stuff and conversations with you          |
+|003| Neko Zombie incidental stuff and conversations with you            |
+|004| Lost Doll incidental stuff                                         |
+|005| Hell's Chef incidental stuff                                       |
+|006| Catherine incidental stuff                                         |
+|007| Mummy Papa incidental stuff                                        |
+|008| Mummy Dog incidental stuff                                         |
+|009| Cactus Gunman incidental stuff                                     |
+|00a| Cactus Girl incidental stuff                                       |
+|00b| TV Fish incidental stuff                                           |
+|00c| Clock Master incidental stuff                                      |
+|00d| My Son incidental stuff                                            |
+|00e| Roulette Boy incidental stuff                                      |
+|00f| Angel Dog incidental stuff                                         |
+|010| Judgement Boy Gold incidental stuff & judgement questions          |
+|011| Gregory Mama                                                       |
+|012| James bothering you                                                |
+|015| Frog Fortune Teller dialogue                                       |
+|016| Death dream & lobby telephone                                      |
+|032| name & gender entry                                                |
+|033| Item names                                                         |
+|034| item descriptions                                                  |
+|035| book descriptions                                                  |
+|036| Gregory Shop item descriptions                                     |
+|037| item use and management, gregory shop                              |
+|038| card placeholders?                                                 |
+|046| save/load messages (with "ribbit")                                 |
+|04b| 50/60 Hz selection                                                 |
+|050| options, save/load messages (no "ribbit")                          |
+|055| FMV subtitles                                                      |
+|05a| Finding hidden items/knocking on stuff                             |
+|063| Hell's Roulette stuff                                              |
+|065| Gregory                                                            |
+|066| Judgement Boy                                                      |
+|067| Neko Zombie                                                        |
+|068| Lost Doll                                                          |
+|069| Hell's Chef                                                        |
+|06a| Catherine                                                          |
+|06b| Mummy Papa                                                         |
+|06c| Mummy Dog                                                          |
+|06d| Cactus Gunman                                                      |
+|06f| TV Fish                                                            |
+|070| Clock Master                                                       |
+|071| My Son                                                             |
+|072| Roulette Boy                                                       |
+|073| Angel Dog                                                          |
+|074| Judgement Boy Gold                                                 |
+|075| Frog Fortune Teller, Cactus Girl                                   |
+|076| James                                                              |
+|077| Dialogues with multiple characters talking                         |
+
+## 029.stm: Held objects
+|folder|contents|
+|---|---|
+|000|candle (gregory)                             |
+|001|knife (hell's chef)                          |
+|002|syringe (catherine)                          |
+|003|small knife                                  |
+|004|gray envelope or folded hanky or something   |
+|005|pill (mummy dog)                             |
+|006|doll (with green dress and blue hair ribbons)|
+|007|gun (cactus gunman likely)                   |
+|008|bouquet of roses                             |
+|009|heaven or hell door                          |
+|00a|star wand (angel dog)                        |
+|00b|lasso (cactus girl)                          |
+|00c|pink obento lunchbox                         |
+|00d|wooden broom                                 |
+|00e|eyeglasses (gregory I think)                 |
+|00f|purple chopsticks?                           |
+|010|bag of chips                                 |
+|011|yellow plate of food with a little flag on it|
+|012|open "Gregory Horror Show" book              |
+|013|banana peel                                  |
+|014|doll (square head)                           |
+|015|dirty book (with inside pages)               |
+|016|remote control                               |
+|017|soul collection light beams effect           |
+|018|pencil                                       |
+|019|fork                                         |
+|01a|donut                                        |
+|01b|a single gray stick/straw/idk                |
+|01c|open sheaf of paper notes                    |
+|01d|a shiny spot effect?                         |
+|01e|starburst effect                             |
+|01f|small yellow star                            |
+|020|small white dots effect                      |
+|021|sunburst rays effect                         |
+|022|white circle glow effect (texture only)      |
+|023|gray 10 ton weight                           |
+|024|another different shiny spot effect          |
+|025|gold dollar sign (judgement)                 |
+|026|red heart (judgement)                        |
+|027|open book with olive green cover             |
+
+## 0aa.stm: Many characters
+|textures and .ghs| models/animations| character|
+|---|---|---|
+|000|001|Gregory           |
+|002|003|Judgement Boy     |
+|004|005|Neko Zombie       |
+|006|007|Lost Doll         |
+|008|009|Hell's Chef       |
+|00a|00b|Catherine         |
+|00c|00d|Mummy Papa        |
+|00e|00f|Mummy Dog         |
+|010|011|Cactus Gunman     |
+|012|013|Cactus Girl       |
+|014|015|TV Fish           |
+|016|017|Clock Master      |
+|018|019|My Son            |
+|01a|01b|Roulette Boy      |
+|01c|01d|Angel Dog         |
+|01e|01f|Judgement Boy Gold|
+|022|023|James             |
+|02c|02d|Devil Dog         |
