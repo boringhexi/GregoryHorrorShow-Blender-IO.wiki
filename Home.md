@@ -16,6 +16,6 @@ Then use this Blender addon to import the resulting .ghs, .map-pm2, or .pm2 file
 - **.pm2**: model parts
   - Usually you don't import these directly. Rather the addon imports them behind the scenes (from a nearby folder in the case of .ghs, or from inside the .map-pm2 file in the case of map-pm2).
   - However, some models can only be imported via pm2 files (such as objects found on the ground).
-  - Textures need to be loaded manually. See [this answer](https://github.com/boringhexi/blender3d_GregoryHorrorShow/wiki/Problems-and-solutions#i-imported-pm2-files-directly-why-are-they-invisible-in-blenders-textured-view-modes).
+  - Textures need to be loaded manually. See: [I imported .pm2 files directly. Why are they invisible in Blender's textured view modes?](https://github.com/boringhexi/blender3d_GregoryHorrorShow/wiki/Problems-and-solutions#i-imported-pm2-files-directly-why-are-they-invisible-in-blenders-textured-view-modes).
 
 
