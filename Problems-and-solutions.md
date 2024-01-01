@@ -9,11 +9,13 @@ See [[Extracted contents of EU FILE.STM]]
 Because their textures aren't imported yet. (Textures are automatically imported with .ghs and .map-pm2 files, but not if you import the .pm2 files by themselves.)
 
 1. Go to the Shading tab
-2. In the Outliner (list of objects in the current scene, on the right side), chose the mesh you wish to texture
-3. Some nodes should appear below in the Shader Editor below
-4. Look for the Image Texture node. It has an Open button that will let you choose a texture.
+2. In the Outliner (list of objects in the current scene, on the right side), find the mesh you wish to texture (orange triangle icon). Expand it to show the Mesh data block (green triangle), then expand that to show any Materials (red checkered circles).
+3. Click on a Material
+4. Some nodes should appear below in the Shader Editor below
+5. Look for the Image Texture node. It has an Open button that will let you choose a texture.
+6. Repeat for any other Materials in the mesh.
 
-## Animated models look blocky/polygonal with sharp creases while they animate
+## Animated models look blocky/polygonal with sharp creases as they animate
 
 It stems from a Blender limitation...
 - Vertex animations are supposed to use 2 sets of vertex positions (start and end) and 2 sets of normals (start and end).
