@@ -1,5 +1,13 @@
 Welcome to the blender3d_GregoryHorrorShow wiki!
 
+## How to install
+1. Download the latest release from the [releases page](https://github.com/boringhexi/blender3d_GregoryHorrorShow/releases). Don't unzip it.
+2. Open Blender, go to Edit &rarr; Preferences.
+3. In the new window that pops up, click Addons in the left column, then click "Install..." near the top right.
+4. Navigate to and choose the file you downloaded in step 1.
+5. If installed correctly, this addon will be the only one shown in the addon window. Enable the checkbox next to it.
+
+
 ## How to use
 
 First use [ghs-tools](https://github.com/boringhexi/ghs-tools) to extract files from the game:
