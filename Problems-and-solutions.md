@@ -1,6 +1,3 @@
-In no particular order.
-
-
 ## I used `ghs-tools` to extract everything, including the .ghs files. Now I've got a folder full of numbers and I have no idea where anything is.
 
 See [[Extracted contents of EU FILE.STM]]
@@ -64,8 +61,28 @@ Because their textures aren't imported yet. (Textures are automatically imported
 
 
 ## Vertex colors, or: Why isn't the inside of Mummy Dog's pill showing?
-TODO
+Typically, the coloring and transparency of a model is controlled by its textures. Vertex colors, which are contained in the model itself, allow a model to have additional coloring and transparency. So in the case of Mummy Dog's pill, when vertex colors are visible, the purple side of the pill becomes bluish-purple and partly transparent.
+
+This importer actually does import vertex colors, but it just doesn't make them visible in Blender. To do so, you'd have to hook up nodes correctly in each material using Blender's Shader Editor. If there is enough demand, I can make the importer do so automatically. However, making vertex colors visible in Blender has the side effect of making it hard to export textures to other model formats, so it would have to be an optional feature.
+
+
+## Why isn't Catherine's syringe displaying correctly? Why is there no blood? I demand blood!
+This is a consequence of alpha transparency sorting. Long story short, the PS2 is doing something differently than Blender and there isn't much I can do about it.
+
+However, there is a workaround we can do which will get us 99% of the way there.
+1. Import Catherine's syringe.
+2. In the Outliner panel at the top right, expand the armature (orange stick figure), then expand the first 3 meshes (orange triangle, then green triangle) until you can see the materials (red checkered circle). You should see 3 materials, with names starting with `b0`, `b1`, and `b2`.
+3. Select the material that starts with `b0`. Under Material Settings, change its Blend Mode to Alpha Clip.
+4. Select the material that starts with `b1`. Under Material Settings, change its Blend Mode to Alpha Clip too.
+5. Select the material that starts with `b2`. Under Material Settings, enable Show Backface.
+
+To get to Material Settings, use the Properties Editor panel at the bottom right. Click the icon of a red checkered sphere (you may need to hover your mouse over the icons and scroll down to see it). Hover your mouse over the Properties panel and scroll down until you see Settings. 
 
 
 ## The ghs_unmatched folder, or: Is it just me or are there some missing .ghs files?
-TODO
+
+So, the game does not make it obvious which .ghs file matches with which models (a .ghs file does not contain models, so the models have to come from somewhere). To find a match between a .ghs file and its models, one must specially hack and observe the game.
+
+Currently there are over a hundred unmatched .ghs files. Among them are probably Gregory Mama attack effects, Hell's Roulette stuff, etc...
+
+Also, some .ghs files are unused and have no models to go with them. These ones will never be matched to models.
