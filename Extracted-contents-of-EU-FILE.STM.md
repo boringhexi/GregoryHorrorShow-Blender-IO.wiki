@@ -1,7 +1,7 @@
 ## EU FILE.STM
 
 |EU file|contents                                                                                                 |
-|-------|---------------------------------------------------------------------------------------------------------|
+|-------|-------------------------------------------------------------------------------|
 |000    |fonts, probably                                                                                          |
 |001    |part of map UI?                                                                                          |
 |002    |unused USA region title screens |
@@ -62,7 +62,7 @@
 |039    |Bedroom Props                                                                                            |
 |03a    |Guest Room                                                                                               |
 |03b    |Guest Room Props                                                                                         |
-|03c    |Figurines                                                                                                |
+|03c    |[Figurines (small)](#03cslistm-figurines-small)                                                          |
 |03d    |Neko Room                                                                                                |
 |03e    |Neko Room Props                                                                                          |
 |03f    |Catherine's Room                                                                                         |
@@ -218,10 +218,10 @@
 |0fc    |Figurine viewer UI, like 01e                                                                          |
 |0fd-110    |stuff above in French…                                                                            |
 |111-124    |stuff above in German…                                                                            |
-|125    |No controller connected message (English)                                                                |
-|126    |No controller connected message (French)                                                                 |
-|127    |No controller connected message (German)                                                                 |
-|128-12a    |PAUSE                                                                                                |
+|125    |No controller connected message (English)                                                             |
+|126    |No controller connected message (French)                                                              |
+|127    |No controller connected message (German)                                                              |
+|128-12a    |PAUSE                                                                                             |
 
 ## 005.stm: Objects found on the ground
 | model file | texture | object |
@@ -243,7 +243,7 @@ And maybe for the other languages, too.
 |---|---|
 |000| various misc messages, James' diary, choice selection (e.g. Yes/No)|
 |001| Gregory incidental stuff                                           |
-|002| Judgement Boy incidental stuff and conversations with you          |
+|002| Judgment Boy incidental stuff and conversations with you          |
 |003| Neko Zombie incidental stuff and conversations with you            |
 |004| Lost Doll incidental stuff                                         |
 |005| Hell's Chef incidental stuff                                       |
@@ -257,7 +257,7 @@ And maybe for the other languages, too.
 |00d| My Son incidental stuff                                            |
 |00e| Roulette Boy incidental stuff                                      |
 |00f| Angel Dog incidental stuff                                         |
-|010| Judgement Boy Gold incidental stuff & judgement questions          |
+|010| Judgment Boy Gold incidental stuff & judgment questions          |
 |011| Gregory Mama                                                       |
 |012| James bothering you                                                |
 |015| Frog Fortune Teller dialogue                                       |
@@ -276,7 +276,7 @@ And maybe for the other languages, too.
 |05a| Finding hidden items/knocking on stuff                             |
 |063| Hell's Roulette stuff                                              |
 |065| Gregory                                                            |
-|066| Judgement Boy                                                      |
+|066| Judgment Boy                                                      |
 |067| Neko Zombie                                                        |
 |068| Lost Doll                                                          |
 |069| Hell's Chef                                                        |
@@ -289,7 +289,7 @@ And maybe for the other languages, too.
 |071| My Son                                                             |
 |072| Roulette Boy                                                       |
 |073| Angel Dog                                                          |
-|074| Judgement Boy Gold                                                 |
+|074| Judgment Boy Gold                                                 |
 |075| Frog Fortune Teller, Cactus Girl                                   |
 |076| James                                                              |
 |077| Dialogues with multiple characters talking                         |
@@ -334,15 +334,37 @@ And maybe for the other languages, too.
 |022|white circle glow effect (texture only)      |
 |023|gray 10 ton weight                           |
 |024|another different shiny spot effect          |
-|025|gold dollar sign (judgement)                 |
-|026|red heart (judgement)                        |
+|025|gold dollar sign (judgment)                 |
+|026|red heart (judgment)                        |
 |027|open book with olive green cover             |
 
+## 03c.sli.stm: Figurines (small)
+|textures and .ghs| models| character|
+|---|---|---|
+|000| (none) | duplicate textures for Cactus Gunman & Cactus Girl|
+|001|002|Gregory|
+|003|004|James|
+|005|006|Neko Zombie|
+|007|008|Catherine|
+|009|00a|Judgment Boy|
+|00b|00c|Lost Doll|
+|00d|00e|Mummy Dog|
+|00f|010|Mummy Papa|
+|011|012|Cactus Gunman & Cactus Girl|
+|013|014|Hell's Chef|
+|015|016|TV Fish|
+|017|018|Roulette Boy|
+|019|01a|Clock Master|
+|01b|01c|My Son|
+|01d|01e|Angel Dog & Devil Dog|
+|01f|020|Judgment Boy Gold|
+
 ## 0aa.stm: Many characters
+(Not all characters are contained in here; Death, Gregory Mama, and Gregory ghost are elsewhere, as are Hell's Roulette copies of Gregory and Roulette Boy)
 |textures and .ghs| models/animations| character|
 |---|---|---|
 |000|001|Gregory           |
-|002|003|Judgement Boy     |
+|002|003|Judgment Boy     |
 |004|005|Neko Zombie       |
 |006|007|Lost Doll         |
 |008|009|Hell's Chef       |
@@ -356,6 +378,6 @@ And maybe for the other languages, too.
 |018|019|My Son            |
 |01a|01b|Roulette Boy      |
 |01c|01d|Angel Dog         |
-|01e|01f|Judgement Boy Gold|
+|01e|01f|Judgment Boy Gold|
 |022|023|James             |
 |02c|02d|Devil Dog         |
