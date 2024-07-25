@@ -289,54 +289,56 @@ And maybe for the other languages, too.
 |071| My Son                                                             |
 |072| Roulette Boy                                                       |
 |073| Angel Dog                                                          |
-|074| Judgment Boy Gold                                                 |
+|074| Judgment Boy Gold                                                  |
 |075| Frog Fortune Teller, Cactus Girl                                   |
 |076| James                                                              |
 |077| Dialogues with multiple characters talking                         |
 
 ## 029.stm: Held objects
-|folder|contents|
-|---|---|
-|000|candle (gregory)                             |
-|001|knife (hell's chef)                          |
-|002|syringe (catherine)                          |
-|003|small knife                                  |
-|004|gray envelope or folded hanky or something   |
-|005|pill (mummy dog)                             |
-|006|doll (with green dress and blue hair ribbons)|
-|007|gun (cactus gunman likely)                   |
-|008|bouquet of roses                             |
-|009|heaven or hell door                          |
-|00a|star wand (angel dog)                        |
-|00b|lasso (cactus girl)                          |
-|00c|pink obento lunchbox                         |
-|00d|wooden broom                                 |
-|00e|eyeglasses (gregory I think)                 |
-|00f|purple chopsticks?                           |
-|010|bag of chips                                 |
-|011|yellow plate of food with a little flag on it|
-|012|open "Gregory Horror Show" book              |
-|013|banana peel                                  |
-|014|doll (square head)                           |
-|015|dirty book (with inside pages)               |
-|016|remote control                               |
-|017|soul collection light beams effect           |
-|018|pencil                                       |
-|019|fork                                         |
-|01a|donut                                        |
-|01b|a single gray stick/straw/idk                |
-|01c|open sheaf of paper notes                    |
-|01d|a shiny spot effect?                         |
-|01e|starburst effect                             |
-|01f|small yellow star                            |
-|020|small white dots effect                      |
-|021|sunburst rays effect                         |
-|022|white circle glow effect (texture only)      |
-|023|gray 10 ton weight                           |
-|024|another different shiny spot effect          |
-|025|gold dollar sign (judgment)                 |
-|026|red heart (judgment)                        |
-|027|open book with olive green cover             |
+Some held objects have animations that directly match a character's animations by number. For example, playing animation 02 of both Gregory and the candle will result in Gregory running with the candle. (Other held objects have animations that match a character, but not with matching animation numbers, e.g. pill and Mummy Dog)
+
+|folder|contents| animations numerically match a character's animations? |
+|---|---|---|
+|000|candle                                       | Gregory |
+|001|big knife                                    | Hell's Chef |
+|002|syringe                                      | Catherine |
+|003|small knife                                  | Catherine |
+|004|gray cloth                                   | Catherine, Angel Dog |
+|005|pill                                         | no match |
+|006|unused doll (green dress, blue hair ribbons) | no match |
+|007|gun                                          | no match |
+|008|bouquet of roses                             | no match |
+|009|heaven or hell door                          | no match |
+|00a|star wand                                    | Angel Dog |
+|00b|lasso                                        | Cactus Girl |
+|00c|pink obento lunchbox                         | Gregory (anim19 doesn't match anyone) |
+|00d|wooden broom                                 | Gregory |
+|00e|eyeglasses                                   | Gregory |
+|00f|purple chopsticks                            | Gregory |
+|010|bag of chips                                 | no match |
+|011|yellow plate of food with a little flag on it| no match |
+|012|open "Gregory Horror Show" book              | no match |
+|013|banana peel                                  | no match |
+|014|doll                                         | no match |
+|015|dirty book (with inside pages)               | no match |
+|016|remote control                               | no match |
+|017|soul collection light beams effect           | no match |
+|018|pencil                                       | no match |
+|019|fork                                         | no match |
+|01a|donut                                        | Catherine |
+|01b|ladle handle                                 | Hell's Chef (position is offset) |
+|01c|open sheaf of paper notes                    | no match |
+|01d|a shiny spot effect                          | no match |
+|01e|starburst effect                             | no match |
+|01f|small yellow star                            | no anims |
+|020|small white dots effect                      | no anims |
+|021|sunburst rays effect                         | no anims |
+|022|white circle glow effect (texture only)      | no anims |
+|023|10 ton weight (roulette boy horror show)     | no match |
+|024|another different shiny spot effect          | no match |
+|025|gold dollar sign (judgment)                  | no match |
+|026|red heart (judgment)                         | no match |
+|027|open book with olive green cover             | no match |
 
 ## 03c.sli.stm: Figurines (small)
 |textures and .ghs| models| character|
