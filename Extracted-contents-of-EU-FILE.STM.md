@@ -310,7 +310,7 @@ Some held objects have animations that directly match a character's animations b
 |008|bouquet of roses                             | no match |
 |009|heaven or hell door                          | no match |
 |00a|star wand                                    | Angel Dog |
-|00b|lasso                                        | Cactus Girl |
+|00b|lasso                                        | no match |
 |00c|pink obento lunchbox                         | Gregory (anim19 doesn't match anyone) |
 |00d|wooden broom                                 | Gregory |
 |00e|eyeglasses                                   | Gregory |
