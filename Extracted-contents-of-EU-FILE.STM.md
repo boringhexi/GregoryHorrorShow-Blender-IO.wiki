@@ -79,7 +79,7 @@
 |04a    |Changing Room Props                                                                                      |
 |04b    |Conference Room                                                                                          |
 |04c    |Conference Room Props                                                                                    |
-|04d    |Save Room                                                                                                |
+|04d    |Save Room and Frog Fortune Teller                                                                        |
 |04e    |Save Room Props                                                                                          |
 |04f    |Library                                                                                                  |
 |050    |Library Props                                                                                            |
