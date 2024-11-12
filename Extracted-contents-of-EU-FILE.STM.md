@@ -53,8 +53,8 @@
 |030    |GAME OVER  model duplicate (with animated “blood drip” effect)                                           |
 |031    |GAME OVER model in French                                                                                |
 |032    |GAME OVER model in German                                                                                |
-|033    |Lobby Culling?                                                                                           |
-|034    |Upper Floor Balcony                                                                                      |
+|033    |Lobby + low-detail Upper Floor Balcony                                                                   |
+|034    |Upper Floor Balcony + low-detail Lobby                                                                   |
 |035    |Lobby Props                                                                                              |
 |036    |Lower Floor Corridor                                                                                     |
 |037    |Lower Floor Corridor Props                                                                               |
@@ -63,16 +63,16 @@
 |03a    |Guest Room                                                                                               |
 |03b    |Guest Room Props                                                                                         |
 |03c    |[Figurines (small)](#03cslistm-figurines-small)                                                          |
-|03d    |Neko Room                                                                                                |
-|03e    |Neko Room Props                                                                                          |
+|03d    |Neko Zombie's Room                                                                                                |
+|03e    |Neko Zombie's Room Props                                                                                          |
 |03f    |Catherine's Room                                                                                         |
 |040    |Catherine's Room Props                                                                                   |
 |041    |Lost Doll's Room                                                                                         |
 |042    |Lost Doll's Room Props                                                                                   |
 |043    |Judgment Factory                                                                                         |
 |044    |Judgment Factory Props                                                                                   |
-|045    |Mummy Fam Room                                                                                           |
-|046    |Mummy Fam Room Props                                                                                     |
+|045    |Mummy Family Room                                                                                           |
+|046    |Mummy Family Room Props                                                                                     |
 |047    |Jacuzzi                                                                                                  |
 |048    |Jacuzzi Props                                                                                            |
 |049    |Changing Room                                                                                            |
