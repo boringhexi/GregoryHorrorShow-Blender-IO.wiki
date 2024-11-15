@@ -98,8 +98,8 @@
 |05d    |Gregory Shop more props (individual items)                                                               |
 |05e    |Courtyard                                                                                                |
 |05f    |Courtyard Props                                                                                          |
-|060    |Catacomb Entrance                                                                                        |
-|061    |Nothing                                                                                                  |
+|060    |Stairs down to B1F                                                                                       |
+|061    |Stairs down to B1F props                                                                                 |
 |062    |Marble Corridor                                                                                          |
 |063    |Nothing                                                                                                  |
 |064    |Luxury Suite                                                                                             |
@@ -130,12 +130,12 @@
 |07d    |Mama's Room Props                                                                                        |
 |07e    |Tower Summit                                                                                             |
 |07f    |Tower Summit Door                                                                                        |
-|080    |Basement Entrance                                                                                        |
-|081    |Basement Entrance Props                                                                                  |
-|082    |BF1 West                                                                                                 |
-|083    |BF1 West Props                                                                                           |
-|084    |BF1 East                                                                                                 |
-|085    |BF1 East Props                                                                                           |
+|080    |B1F Central                                                                                        |
+|081    |B1F Central Props                                                                                  |
+|082    |B1F West                                                                                                 |
+|083    |B1F West Props                                                                                           |
+|084    |B1F East                                                                                                 |
+|085    |B1F East Props                                                                                           |
 |086    |UNUSED ROOM?!                                                                                            |
 |087    |UNUSED ROOM?! Props                                                                                      |
 |088    |Tower Base                                                                                               |
