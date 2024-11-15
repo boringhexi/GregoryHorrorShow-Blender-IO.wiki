@@ -120,8 +120,8 @@
 |073    |Roulette Boy's Room Props                                                                                |
 |074    |2F East Vacancy                                                                                          |
 |075    |2F East Vacancy Props                                                                                    |
-|076    |Common Room Bits                                                                                         |
-|077    |Chef's Room?                                                                                             |
+|076    |Hell's Chef's Room                                                                                       |
+|077    |Hell's Chef's Room Props                                                                                 |
 |078    |Clock Fam's Room                                                                                         |
 |079    |Clock Fam's Room Props                                                                                   |
 |07a    |Gold Room                                                                                                |
