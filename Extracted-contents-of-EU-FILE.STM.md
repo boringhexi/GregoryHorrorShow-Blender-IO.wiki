@@ -93,9 +93,9 @@
 |058    |Dining Room Props                                                                                        |
 |059    |Kitchen                                                                                                  |
 |05a    |Kitchen Props                                                                                            |
-|05b    |Room Dupe?                                                                                               |
+|05b    |Gregory Shop                                                                                             |
 |05c    |Gregory Shop Props                                                                                       |
-|05d    |Gregory Shop B                                                                                           |
+|05d    |Gregory Shop more props (individual items)                                                               |
 |05e    |Courtyard A                                                                                              |
 |05f    |Courtyard B                                                                                              |
 |060    |Catacomb Entrance                                                                                        |
