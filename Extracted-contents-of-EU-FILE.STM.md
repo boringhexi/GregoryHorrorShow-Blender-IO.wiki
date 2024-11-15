@@ -96,8 +96,8 @@
 |05b    |Gregory Shop                                                                                             |
 |05c    |Gregory Shop Props                                                                                       |
 |05d    |Gregory Shop more props (individual items)                                                               |
-|05e    |Courtyard A                                                                                              |
-|05f    |Courtyard B                                                                                              |
+|05e    |Courtyard                                                                                                |
+|05f    |Courtyard Props                                                                                          |
 |060    |Catacomb Entrance                                                                                        |
 |061    |Nothing                                                                                                  |
 |062    |Marble Corridor                                                                                          |
