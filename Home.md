@@ -1,4 +1,4 @@
-Welcome to the blender3d_GregoryHorrorShow wiki!
+Welcome to the GregoryHorrorShow-Blender-IO wiki!
 
 ## How to install
 1. Download the latest release from the [releases page](https://github.com/boringhexi/blender3d_GregoryHorrorShow/releases). Don't unzip it.
