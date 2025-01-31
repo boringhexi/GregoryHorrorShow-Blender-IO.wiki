@@ -16,7 +16,7 @@ First, set up a new Workspace tab to use as your animation viewer.
 
 Now, to play an animation:
 1. Import an animated .ghs model if you haven't already. The left panel will fill up with orange bars. Each bar is an animation.
-  - The default import option for `GHS animation` is `NLA Tracks`, don't change it.
+  - The default import option for `GHS animation` is `Easy animation viewer`, don't change it.
 2. Activate an animation: Next to the animation you wish to play, click the star so it turns white.
 3. Set the playback range so it loops correctly: Click the orange bar of the animation you wish to play. It will become surrounded with a white dashed line. Now hit <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd>, and a red shaded "border" of sorts will appear around the orange bar.
 4. Now hit <kbd>Space</kbd> to play or pause the animation.
@@ -66,10 +66,18 @@ Typically, the coloring and transparency of a model is controlled by its texture
 This importer actually does import vertex colors, but it just doesn't make them visible in Blender. To do so, you'd have to hook up nodes correctly in each material using Blender's Shader Editor. If there is enough demand, I can make the importer do so automatically. However, making vertex colors visible in Blender has the side effect of making it hard to export textures to other model formats, so it would have to be an optional feature.
 
 
-## Why isn't Catherine's syringe displaying correctly? Why is there no blood? I demand blood!
+## Why isn't Catherine's syringe displaying correctly?
 This is a consequence of alpha transparency sorting. Long story short, the PS2 is doing something differently than Blender and there isn't much I can do about it.
 
 However, there is a workaround we can do which will get us 99% of the way there.
+### Blender 4.x.x
+1. Import Catherine's syringe.
+2. In the Outliner panel at the top right, do a search for `b00_p000_0x020_ds_blend`.
+3. Select the material (red checkered circle) that appears in the list. Under Material Settings, change its Blend Mode to Dithered.
+
+To get to Material Settings, use the Properties Editor panel at the bottom right. Click the icon of a red checkered sphere (you may need to hover your mouse over the icons and scroll down to see it). Hover your mouse over the Properties panel and scroll down until you see Settings. 
+
+### Blender 3.x.x
 1. Import Catherine's syringe.
 2. In the Outliner panel at the top right, expand the armature (orange stick figure), then expand the first 3 meshes (orange triangle, then green triangle) until you can see the materials (red checkered circle). You should see 3 materials, with names starting with `b0`, `b1`, and `b2`.
 3. Select the material that starts with `b0`. Under Material Settings, change its Blend Mode to Alpha Clip.
