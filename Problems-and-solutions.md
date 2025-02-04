@@ -77,6 +77,8 @@ However, there is a workaround we can do which will get us 99% of the way there.
 
 To get to Material Settings, use the Properties Editor panel at the bottom right. Click the icon of a red checkered sphere (you may need to hover your mouse over the icons and scroll down to see it). Hover your mouse over the Properties panel and scroll down until you see Settings. 
 
+(Or better yet, if you want smoother number outlines instead of the slightly grainy dither effect, you can use a Shader Node setup to replicate Blender 3.x's Alpha Clip mode. See the *Mask* section under https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html#alpha-modes)
+
 ### Blender 3.x.x
 1. Import Catherine's syringe.
 2. In the Outliner panel at the top right, expand the armature (orange stick figure), then expand the first 3 meshes (orange triangle, then green triangle) until you can see the materials (red checkered circle). You should see 3 materials, with names starting with `b0`, `b1`, and `b2`.
