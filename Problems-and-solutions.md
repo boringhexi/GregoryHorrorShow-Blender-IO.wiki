@@ -40,8 +40,6 @@ It stems from a Blender limitation...
 
 There is sort of a way around this (merge vertices and use Blender's automatic normals with auto-smoothing). If there's enough demand, I'll make it an option you can choose before importing.
 
-(Note to those hoping to upload to The Models Resource: You're stuck with the blocky models, as merging vertices modifies the geometry, which is against the rules for their model uploads)
-
 
 ## Some animations look weird, is this a bug?
 
