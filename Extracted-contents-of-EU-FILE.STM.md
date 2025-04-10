@@ -95,7 +95,7 @@
 |05a    |Kitchen Props                                                                                            |
 |05b    |Gregory Shop                                                                                             |
 |05c    |Gregory Shop Props                                                                                       |
-|05d    |Gregory Shop more props (individual items)                                                               |
+|05d    |[Gregory Shop items on display](#05dslistm-gregory-shop-items-on-display)                                |
 |05e    |Courtyard                                                                                                |
 |05f    |Courtyard Props                                                                                          |
 |060    |Stairs down to B1F                                                                                       |
@@ -191,10 +191,10 @@
 |0ba    |Mama Attacks B                                                                                           |
 |0bb    |Mama Attacks C                                                                                           |
 |0bc    |Mama Attacks D                                                                                           |
-|0bd    |Angel Moves                                                                                              |
+|0bd    |Angel Dog Horror Show effects                                                                            |
 |0be    |Final Escape effects?                                                                                    |
 |0bf    |Final Escape effects?                                                                                    |
-|0c0    |Roulette Boy Horror Effects                                                                              |
+|0c0    |Roulette Boy Horror Show effects                                                                         |
 |0c1-0e8   |just 16 bytes of 0xff                                                                                 |
 |0e9    |part of map UI? Like 001                                                                              |
 |0ea    |EU title screen, this one is actually used                  |
@@ -360,6 +360,59 @@ Some held objects have animations that directly match a character's animations b
 |01b|01c|My Son|
 |01d|01e|Angel Dog & Devil Dog|
 |01f|020|Judgment Boy Gold|
+
+## 05d.sli.stm: Gregory Shop items on display
+| textures and .ghs | model(s) | corresponding name from 007.stm |
+|---|---|---|
+|001|002|100% Juice|
+|003|004|Apple Juice|
+|005|006|Orange Juice|
+|007|008|Energy Drink|
+|009|00a|ハーブティー (Herb Tea)|
+|00b|00c|Spring Water|
+|00d|00e|Chocolate|
+|00f|010|Marshmallow|
+|011|012|Pudding|
+|013|014|Nougat|
+|015|016|Candy|
+|017|018|Jello|
+|019|01a|Confeito|
+|01b|01c|Headache Medicine|
+|01d|01e|Laughing Shrooms|
+|01f|020|Antiacid|
+|021|022|Sedative|
+|023|024|しっぷ (Poultice)|
+|025|026|Eyedrops|
+|027|028|Chinese Remedy|
+|029|02a|Bandage|
+|02b|02c|Mind Up|
+|02d|02e|Speed Up|
+|02f|030|Empty Can|
+|031|032|Kettle|
+|033|034|Hanger|
+|035|036|Trading Card|
+|037|038|No corresponding name (model says "GREGORY energy")|
+|039|03a|Fruit of Time|
+|03b|03c|The Gunman|
+|03d|03e|Judgement Day|
+|03f|040|Spin the Wheel|
+|041|042|Me and My Dolly|
+|043|044|Warped Time|
+|045|046|Brother's Lasso|
+|047|048|I Hate Smoke|
+|049|04a|Sick but Happy|
+|04b|04c|Syringe Monthly|
+|04d|04e|Fish Life|
+|04f|050|Tough Choice!|
+|051|052|Blood Horoscope|
+|053|054|Prison of Hope|
+|055|056|Gregory Exposed|
+|057|058|Back in Time|
+|059|05a|Angel Photos|
+|05b|05c|Guide to Poison|
+|05d|05e|Banana Peel|
+|05f|060|Doll|
+
 
 ## 0aa.stm: Many characters
 (Not all characters are contained in here; Death, Gregory Mama, and Gregory ghost are elsewhere, as are Hell's Roulette copies of Gregory and Roulette Boy)
