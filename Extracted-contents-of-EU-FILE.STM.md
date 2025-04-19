@@ -391,7 +391,7 @@ Some held objects have animations that directly match a character's animations b
 |031|032|Kettle|
 |033|034|Hanger|
 |035|036|Trading Card|
-|037|038|No corresponding name (model says "GREGORY energy")|
+|037|038|Battery|
 |039|03a|Fruit of Time|
 |03b|03c|The Gunman|
 |03d|03e|Judgement Day|
