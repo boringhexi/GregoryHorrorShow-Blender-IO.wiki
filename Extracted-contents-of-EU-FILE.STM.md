@@ -58,8 +58,8 @@
 |035    |Lobby Props                                                                                              |
 |036    |Lower Floor Corridor                                                                                     |
 |037    |Lower Floor Corridor Props                                                                               |
-|038    |Bedroom                                                                                                  |
-|039    |Bedroom Props                                                                                            |
+|038    |Ground Floor Vacancy                                                                                     |
+|039    |Ground Floor Vacancy Props                                                                               |
 |03a    |Guest Room                                                                                               |
 |03b    |Guest Room Props                                                                                         |
 |03c    |[Figurines (small)](#03cslistm-figurines-small)                                                          |
@@ -119,7 +119,7 @@
 |072    |Roulette Boy’s room                                                                                      |
 |073    |Roulette Boy's Room Props                                                                                |
 |074    |2F East Vacancy                                                                                          |
-|075    |2F East Vacancy Props                                                                                    |
+|075    |2F East Vacancy Props (uses same .ghs files as 039 Ground Floor Vacancy Props)                           |
 |076    |Hell's Chef's Room                                                                                       |
 |077    |Hell's Chef's Room Props                                                                                 |
 |078    |Clock Fam's Room                                                                                         |
