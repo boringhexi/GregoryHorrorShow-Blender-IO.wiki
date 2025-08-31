@@ -327,7 +327,7 @@ Some held objects have animations that directly match a character's animations b
 |019|fork                                         | no match |
 |01a|donut                                        | Catherine |
 |01b|ladle handle                                 | Hell's Chef (position is offset) |
-|01c|open sheaf of paper notes                    | no match |
+|01c|pages w/ turning anim                        | no match |
 |01d|a shiny spot effect                          | no match |
 |01e|starburst effect                             | no match |
 |01f|small yellow star                            | no anims |
