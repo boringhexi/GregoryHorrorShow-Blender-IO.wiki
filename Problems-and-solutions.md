@@ -77,7 +77,7 @@ To get to Material Settings, use the Properties Editor panel at the bottom right
 
 (Or better yet, if you want smoother number outlines instead of the slightly grainy dither effect, you can use a Shader Node setup to replicate Blender 4.1's Alpha Clip mode. See the *Mask* section under https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html#alpha-modes)
 
-### Blender 4.1
+### Blender 4.1 and earlier
 1. Import Catherine's syringe.
 2. In the Outliner panel at the top right, do a search for `0x020_ds_blend`.
 3. Select the material (red checkered circle) that appears in the list. Under Material Settings, change its Blend Mode to Alpha Clip.
