@@ -48,20 +48,9 @@ See [this list of known animation oddities](https://github.com/boringhexi/blende
 
 ## I imported .pm2 files directly. Why are they invisible in Blender's textured view modes?
 
-Because their textures aren't imported yet. (Textures are automatically imported with .ghs and .map-pm2 files, but not if you import the .pm2 files by themselves.)
+By default, textures are not imported when .pm2 files are imported directly, but there is an advanced option to get around this.
 
-1. Go to the Shading tab
-2. In the Outliner (list of objects in the current scene, on the right side), find the mesh you wish to texture (orange triangle icon). Expand it to show the Mesh data block (green triangle), then expand that to show any Materials (red checkered circles).
-3. Click on a Material
-4. Some nodes should appear below in the Shader Editor below
-5. Look for the Image Texture node. It has an Open button that will let you choose a texture.
-6. Repeat for any other Materials in the mesh.
-
-
-## Vertex colors, or: Why isn't the inside of Mummy Dog's pill showing?
-Typically, the coloring and transparency of a model is controlled by its textures. Vertex colors, which are contained in the model itself, allow a model to have additional coloring and transparency. So in the case of Mummy Dog's pill, when vertex colors are visible, the purple side of the pill becomes bluish-purple and partly transparent.
-
-This importer actually does import vertex colors, but it just doesn't make them visible in Blender. To do so, you'd have to hook up nodes correctly in each material using Blender's Shader Editor. If there is enough demand, I can make the importer do so automatically. However, making vertex colors visible in Blender has the side effect of making it hard to export textures to other model formats, so it would have to be an optional feature.
+In the import options, open the Advanced panel, and among the advanced options you will see `PM2 texture directory`. Paste in the absolute path to the directory containing the textures, then import the .pm2 files.
 
 
 ## Why isn't Catherine's syringe displaying correctly?
@@ -89,6 +78,6 @@ To get to Material Settings, use the Properties Editor panel at the bottom right
 
 So, the game does not make it obvious which .ghs file matches with which models (a .ghs file does not contain models, so the models have to come from somewhere). To find a match between a .ghs file and its models, one must specially hack and observe the game.
 
-Currently there are over a hundred unmatched .ghs files. Among them are probably Gregory Mama attack effects, Hell's Roulette stuff, etc...
+Currently there are over sixty unmatched .ghs files. Among them are probably Gregory Mama attack effects, some characters' Horror Show effects, etc...
 
 Also, some .ghs files are unused and have no models to go with them. These ones will never be matched to models.
